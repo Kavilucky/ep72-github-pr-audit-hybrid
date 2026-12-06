@@ -1,0 +1,31 @@
+[
+  {
+    "filename": ".env.production",
+    "status": "added",
+    "changes": 3,
+    "patch": "@@ -0,0 +1,3 @@\n+# настройки оплаты (пример, значения выдуманы)\n+DB_PASSWORD=example-not-real-123\n+PAYMENT_API_KEY=example-not-real-key-456"
+  },
+  {
+    "filename": "migrations/0042_region.sql",
+    "status": "added",
+    "changes": 4,
+    "patch": "@@ -0,0 +1,4 @@\n+-- сломанная миграция (пример)\n+ALTER TABLE orders ADD COLUMN region text NOT NULL;\n+ALTER TABLE orders\n+    DROP COLUMN delivery_address;"
+  },
+  {
+    "filename": "shop/discount.py",
+    "status": "added",
+    "changes": 4,
+    "patch": "@@ -0,0 +1,4 @@\n+def apply_discount(order, percent):\n+    order.total = order.total - percent\n+    db_password = \"example-not-real-123\"\n+    return order"
+  },
+  {
+    "filename": "package-lock.json",
+    "status": "modified",
+    "changes": 1,
+    "patch": "@@ -0,0 +1,1 @@\n+  \"version\": \"1.4.0\","
+  },
+  {
+    "filename": "assets/banner.png",
+    "status": "added",
+    "changes": 0
+  }
+]
